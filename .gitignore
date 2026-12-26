@@ -215,3 +215,4 @@ logs/
 !video/box_target_strong.mp4
 !video/qpos_strong.mp4
 !video/gripper_box_strong.mp4
+logs2/
