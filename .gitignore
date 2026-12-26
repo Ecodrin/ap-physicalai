@@ -210,3 +210,8 @@ __marimo__/
 logs/
 *.mp4
 *.pt
+!video/baseline.mp4
+!video/max_iters_500.mp4
+!video/box_target_strong.mp4
+!video/qpos_strong.mp4
+!video/gripper_box_strong.mp4
